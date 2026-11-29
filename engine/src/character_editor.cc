@@ -8126,12 +8126,14 @@ static void characterEditorStimpakEditPerks()
             } else {
                 color = rank != 0 ? COLOR_LIGHT_GREY : COLOR_GREEN;
             }
-            fontDrawText(gPerkDialogWindowBuffer + PERK_WINDOW_WIDTH * y + PERK_WINDOW_LIST_X, options[index].name, PERK_WINDOW_WIDTH, PERK_WINDOW_WIDTH, color);
-
             char rankText[16];
             int maxRank = perkGetMaxRank(perk);
             snprintf(rankText, sizeof(rankText), maxRank > 0 ? "%d/%d" : "%d", rank, maxRank);
             int width = fontGetStringWidth(rankText);
+
+            // Long names (translations) end in "..." clear of the rank.
+            std::string name = stimpakFitText(options[index].name, PERK_WINDOW_LIST_WIDTH - width - 6);
+            fontDrawText(gPerkDialogWindowBuffer + PERK_WINDOW_WIDTH * y + PERK_WINDOW_LIST_X, name.c_str(), PERK_WINDOW_WIDTH, PERK_WINDOW_WIDTH, color);
             fontDrawText(gPerkDialogWindowBuffer + PERK_WINDOW_WIDTH * y + PERK_WINDOW_LIST_X + PERK_WINDOW_LIST_WIDTH - width, rankText, PERK_WINDOW_WIDTH, PERK_WINDOW_WIDTH, color);
             y += lineHeight;
         }
