@@ -1642,7 +1642,7 @@ wait 800
 key +
 key +
 wait 300
-click 460 316
+click 503 301
 wait 800
 key enter
 until stimpak 30000

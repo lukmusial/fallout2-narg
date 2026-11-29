@@ -1,5 +1,9 @@
 ## Changelog
 
+### Unreleased
+
+- [Stimpak](https://github.com/lukmusial/fallout2-stimpak) 1.1.0: saves made before the Restoration Project was installed load in Stimpak and from LOAD GAME on the modded game, and the Location card's TRAVEL button is no longer cut off.
+
 ### Version 1.0.0
 
 First release.
