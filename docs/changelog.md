@@ -1,6 +1,6 @@
 ## Changelog
 
-### Unreleased
+### Version 1.0.1
 
 - [Stimpak](https://github.com/lukmusial/fallout2-stimpak) 1.1.0: saves made before the Restoration Project was installed load in Stimpak and from LOAD GAME on the modded game, the Location card's TRAVEL button is no longer cut off, and Stimpak's texts can be shown in Polish (translation by Fallout Corner, [@falloutcorner](https://x.com/falloutcorner) on X). Long perk names in the perks list end in "..." instead of running past the list's edge.
 

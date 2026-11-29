@@ -1,5 +1,24 @@
 ## Tests of a release
 
+### 1.0.1
+
+`narg_v1.0.1_macos.zip` (7.7 MB; sha256 `cfc14ec8…a22fbd`), Release engine
+with Stimpak 1.1.0, extracted into a copy of vanilla Fallout 2, installed with
+`narg-install.sh --resolution 1920x1080` and run hidden with the configuration
+as installed (`tools/dev/compat_run.py --app "Fallout 2 Narg Edition.app"`):
+`tests/compat/edition.txt` (main menu, new game), `tests/compat/stimpak.txt`
+(Stimpak opens slot 1, its hub, PLAY) and the Den (`towns:denbus1`, empty disk
+cache).
+
+| Check | Vanilla |
+|---|---|
+| main menu, new game, Stimpak hub and PLAY, Den | PASS |
+| `data/hd/cache` after the run | 510 MB |
+| errors in `debug.log` | the game's own script notes on loading a save (Kladwtwn, ZSWsign) |
+
+Engine tests: 6/6 unit, 99/99 HD and Stimpak (the engine repository's
+`tests/run_tests.py`), and Stimpak's own 13/13.
+
 ### 1.0.0
 
 `narg_v1.0.0_macos.zip` (7.7 MB; sha256 `f97c5937…b5d9c`), Release
